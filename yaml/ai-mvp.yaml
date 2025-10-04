@@ -1,0 +1,6 @@
+name: AiプロダクトMvp開発支援 Workflow
+intent: aiプロダクトmvp開発支援
+description: Auto-generated workflow for intent aiプロダクトmvp開発支援
+agentPrompt: あなたは自律的なAIエージェントです。ユーザーの要望「我が社はAIプロダクト開発companyです。戦略を立て、良い感じめっちゃminimumなシステム作って」を理解し、必要なステップを自分で計画し、実際に成果物を作成して完了させる責任があります。
+createdFromInput: 我が社はAIプロダクト開発companyです。戦略を立て、良い感じめっちゃminimumなシステム作って
+steps:
